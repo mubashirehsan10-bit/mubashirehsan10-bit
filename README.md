@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+👋;I'm+Mubashir+Ehsan;Passionate+Developer;C%2B%2B+Enthusiast)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+👋;I'm+Mubashir+Ehsan;Passionate+Developer)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 <img align="right" width="350" src="https://media.giphy.com/media/SWoSkN6DxTszqKSJFH/giphy.gif" alt="Coding">
 
-Hi! I'm **Mubashir Ehsan**, a passionate software developer based in **Lahore, Pakistan**. With a **Bachelor's degree in Computer Science from FAST NUCES Lahore**, I have a strong foundation in programming, software engineering, and problem-solving.
+Hi! I'm **Mubashir Ehsan**, a passionate software developer based in **Lahore, Pakistan**. With a **Bachelor's degree in Computer Science from FAST NUCES Lahore**, I have a strong foundation in programming and software development.
 
 My main focus is on building **robust, scalable, and user-friendly** software applications using **C++** and **Python**.
 
@@ -61,14 +61,14 @@ My main focus is on building **robust, scalable, and user-friendly** software ap
 
 <div align="center">
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **🏥 MediCore** | Hospital Management System with patient records, appointments & billing | C++ • OOP |
-| **🏢 Company Management** | Employee & transaction tracking with Singleton pattern | C++ |
-| **🎮 Tic Tac Toe Web** | C++ backend connected to HTML/CSS frontend | C++ • cpp-httplib |
-| **🚦 Smart Traffic Control** | Digital logic design with Logisim | Logisim • Logic Gates |
-| **🧮 Calc Engine** | Parser, evaluator & graphing tool | C++ • AST |
-| **🌐 Developer Portfolio** | Multi-page personal portfolio website | Web Dev |
+| Project | Description | Tech | Repository |
+|---------|-------------|------|------------|
+| **🏥 MediCore** | Hospital Management System with patient records, appointments & billing | C++ • OOP | [View](https://github.com/mubashirehsan10-bit/MediCore) |
+| **🏢 Company Management** | Employee & transaction tracking with Singleton pattern | C++ | [View](https://github.com/mubashirehsan10-bit/Company-Management-System) |
+| **🎮 Tic Tac Toe Web** | C++ backend connected to HTML/CSS frontend | C++ • cpp-httplib | [View](https://github.com/mubashirehsan10-bit/Tic-Tac-Toe-Web) |
+| **🚦 Smart Traffic Control** | Digital logic design with Logisim | Logisim • Logic Gates | [View](https://github.com/mubashirehsan10-bit/Smart-Traffic-Control) |
+| **🧮 Calc Engine** | Parser, evaluator & graphing tool | C++ • AST | [View](https://github.com/mubashirehsan10-bit/Calc-Engine) |
+| **🌐 Developer Portfolio** | Multi-page personal portfolio website | Web Dev | [View](https://github.com/mubashirehsan10-bit/Developer-Portfolio) |
 
 </div>
 
