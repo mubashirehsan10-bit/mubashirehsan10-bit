@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+👋;I'm+Mubashir+Ehsan;Passionate+Software+Developer;C%2B%2B+%7C+Python+%7C+Web+Dev)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+👋;I'm+Mubashir+Ehsan;Passionate+Developer;C%2B%2B+Enthusiast)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 <img align="right" width="350" src="https://media.giphy.com/media/SWoSkN6DxTszqKSJFH/giphy.gif" alt="Coding">
 
-Hi! I'm **Mubashir Ehsan**, a passionate software developer based in **Lahore, Pakistan**. With a **Bachelor's degree in Computer Science from FAST NUCES Lahore**, I have a strong foundation in programming and have been actively involved in various projects.
+Hi! I'm **Mubashir Ehsan**, a passionate software developer based in **Lahore, Pakistan**. With a **Bachelor's degree in Computer Science from FAST NUCES Lahore**, I have a strong foundation in programming, software engineering, and problem-solving.
 
 My main focus is on building **robust, scalable, and user-friendly** software applications using **C++** and **Python**.
 
@@ -98,7 +98,7 @@ My main focus is on building **robust, scalable, and user-friendly** software ap
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mubashir-ehsan-a56b60378)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mubashirehsan10-bit)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubashirehsan10@gmail.com)
 
 </div>
 
