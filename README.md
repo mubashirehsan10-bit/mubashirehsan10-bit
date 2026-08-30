@@ -1,106 +1,117 @@
-# Mubashir Ehsan
+<div align="center">
 
-[![GitHub 
-Stats](https://github-readme-stats.vercel.app/api?username=mubashirehsan10-Stats](https://github-readme-stats.vercel.app/api?username=mubashrehsan10-bit&theme=monokai)](https://github.com/mubashir-ehsan10-bit)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+👋;I'm+Mubashir+Ehsan;Passionate+Software+Developer;C%2B%2B+%7C+Python+%7C+Web+Dev)
 
-## About Me
+</div>
 
-Hi! I'm Mubashir Ehsan, a passionate software developer based in Lahore, 
-Pakistan. With a Bachelor's degree in Computer Science from FAST NUCES 
-Lahore, I have a strong foundation in programming and have been actively 
-involved in various projects. My main focus is on building robust, 
-scalable, and user-friendly software applications using C++ and Python.
+---
 
-## Tech Stack
+# 🚀 Mubashir Ehsan
 
-### Languages
+<div align="center">
 
-- **C++**: Proficient in developing efficient and maintainable C++ 
-applications.
-- **Python**: Strong in data analysis and automation using Python 
-libraries.
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mubashirehsan10-bit&theme=radical&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&icon_color=00D4FF&show_icons=true)](https://github.com/mubashirehsan10-bit)
 
-### Frameworks and Libraries
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mubashirehsan10-bit&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff)](https://github.com/mubashirehsan10-bit)
 
-- **SFML**: Used for developing graphical applications.
-- **cpp-httplib**: Utilized for creating web applications in C++.
+</div>
 
-### Design Patterns
+---
 
-- **Singleton Pattern**: Implemented for single-point access to a 
-resource.
-- **Rule of Three**: Used for ensuring proper deletion and 
-copying of objects.
-- **Manual Dynamic Memory Management**: Used for managing memory in C++.
+## 🎯 About Me
 
-### Tools and Platforms
+<img align="right" width="350" src="https://media.giphy.com/media/SWoSkN6DxTszqKSJFH/giphy.gif" alt="Coding">
 
-- **Git/GitHub**: Proficient in version control and collaboration.
-- **Logisim**: Utilized for digital logic design simulations.
+Hi! I'm **Mubashir Ehsan**, a passionate software developer based in **Lahore, Pakistan**. With a **Bachelor's degree in Computer Science from FAST NUCES Lahore**, I have a strong foundation in programming and have been actively involved in various projects.
 
-### DSA and Software Engineering
+My main focus is on building **robust, scalable, and user-friendly** software applications using **C++** and **Python**.
 
-- **Data Structures**: Strong knowledge in arrays, linked lists, stacks, 
-queues, trees, and graphs.
-- **Algorithms**: Proficient in sorting, searching, and complex 
-algorithms.
-- **Software Engineering Principles**: Familiar with Agile 
-methodologies and software development best practices.
+---
 
-## Featured Projects
+## 💻 Tech Stack
 
-### MediCore — C++ Hospital Management System
+<div align="center">
 
-A comprehensive hospital management system developed using C++ and 
-object-oriented principles. It includes features for managing patient 
-records, appointments, and billing.
+### 🔧 Languages
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### C++ Company Management System
+### 📚 Frameworks & Libraries
+![SFML](https://img.shields.io/badge/SFML-8CC445?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![cpp--httplib](https://img.shields.io/badge/cpp--httplib-004B87?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-A management system that tracks company records, employees, and 
-transactions. It incorporates the Singleton pattern and manual dynamic 
-memory management.
+### 🎨 Design Patterns
+- **Singleton Pattern** • **Rule of Three** • **Dynamic Memory Management**
 
-### C++ Tic Tac Toe — Web Connected
+### 🛠️ Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Logisim](https://img.shields.io/badge/Logisim-FF6B6B?style=for-the-badge&logoColor=white)
 
-A C++ backend for a Tic Tac Toe game connected to an HTML/CSS frontend 
-using the `cpp-httplib` library. This project demonstrates web development 
-and backend integration.
+### 📊 DSA & Software Engineering
+- **Data Structures**: Arrays • Linked Lists • Stacks • Queues • Trees • Graphs
+- **Algorithms**: Sorting • Searching • Complex Algorithms
+- **Principles**: Agile • Design Patterns • Best Practices
 
-### Smart Traffic Light Control System
+</div>
 
-A digital logic design project simulated using Logisim, covering various 
-logic gates, MUXes, decoders, and flip-flops. This project showcases my 
-understanding of digital systems.
+---
 
-### Calc Engine
+## 🌟 Featured Projects
 
-A C++ application that includes a parser, evaluator, AST, and graphing 
-interface. It is a versatile tool for mathematical computations and 
-visualization.
+<div align="center">
 
-### Developer Portfolio
+| Project | Description | Tech |
+|---------|-------------|------|
+| **🏥 MediCore** | Hospital Management System with patient records, appointments & billing | C++ • OOP |
+| **🏢 Company Management** | Employee & transaction tracking with Singleton pattern | C++ |
+| **🎮 Tic Tac Toe Web** | C++ backend connected to HTML/CSS frontend | C++ • cpp-httplib |
+| **🚦 Smart Traffic Control** | Digital logic design with Logisim | Logisim • Logic Gates |
+| **🧮 Calc Engine** | Parser, evaluator & graphing tool | C++ • AST |
+| **🌐 Developer Portfolio** | Multi-page personal portfolio website | Web Dev |
 
-A multi-page website showcasing my skills, projects, and contact 
-information. It's a personal space to share my work and connect with 
-potential employers.
+</div>
 
-## Currently Learning
+---
 
-- **C++**: Mastering advanced features and best practices.
-- **DSA**: Exploring complex data structures and algorithms.
-- **Problem Solving**: Enhancing my ability to tackle challenging 
-programming problems.
-- **Software Engineering**: Understanding project management and design 
-patterns.
-- **Web/Backend Development**: Learning web technologies and backend 
-frameworks.
+## 🎓 Currently Learning
 
-## Connect With Me
+<div align="center">
 
-- **LinkedIn**: 
-[LinkedIn](https://linkedin.com/in/mubashir-ehsan-a56b60378)
-- **GitHub**: [GitHub](https://github.com/mubashirehsan10-bit)
+```
+┌─────────────────────────────────────────┐
+│  📖 Mastering Advanced C++ Features    │
+│  🧠 Exploring Complex DSA Algorithms   │
+│  🎯 Enhancing Problem-Solving Skills   │
+│  🏗️  Understanding Design Patterns     │
+│  🌐 Web/Backend Development Frameworks │
+└─────────────────────────────────────────┘
+```
 
-Feel free to reach out if you have any questions or opportunities to 
-collaborate on projects. Happy coding! 😊
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mubashir-ehsan-a56b60378)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mubashirehsan10-bit)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 *"Code is poetry in action"*
+
+Feel free to reach out if you have any questions or opportunities to collaborate on projects! 
+
+⭐ **If you like my work, consider giving a star!** ⭐
+
+**Happy coding! 😊**
+
+</div>
