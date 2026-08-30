@@ -58,25 +58,6 @@ I'm a software developer based in **Lahore, Pakistan**, with a **B.S. in Compute
 | 🚦 **[Smart Traffic Control](https://github.com/mubashirehsan10-bit/Logic_design_projects)** | Digital logic circuit for traffic signal control | `Logisim` `Logic Design` |
 | 🌐 **[Developer Portfolio](https://github.com/mubashirehsan10-bit/portfolio)** | Multi-page personal portfolio site | `HTML` `CSS` `JS` |
 
-<sub>📌 Update the links above to point directly at each project's repo — it makes the table clickable and much more useful to visitors.</sub>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mubashirehsan10-bit&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&icon_color=00D4FF" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashirehsan10-bit&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff" width="42%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mubashirehsan10-bit&theme=radical&hide_border=true&background=0d1117&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" width="60%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=mubashirehsan10-bit&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10" width="80%"/>
-
-</div>
-
-<br/>
-
 ## 🎓 Currently Learning
 
 - 📖 Advanced C++ (templates, move semantics, concurrency)
