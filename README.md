@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-I'm a software developer based in **Lahore, Pakistan**, with a **B.S. in Computer Science from FAST-NUCES Lahore**. I build robust, well-structured software — mostly in **C++** and **Python** — and I care about doing things the "right" way: clean architecture, solid data structures, and design patterns that actually earn their keep.
+I'm a software developer based in **Lahore, Pakistan**, with a **B.S. in Computer Science from FAST-NUCES Lahore**. I build robust, well-structured software mostly in **C++** and **Python** and I care about doing things the "right" way: clean architecture, solid data structures, and design patterns that actually earn their keep.
 
 - 🔭 Currently building projects around **systems programming** and **backend development**
 - 🌱 Deepening my knowledge of **advanced C++**, **DSA**, and **design patterns**
@@ -62,7 +62,7 @@ I'm a software developer based in **Lahore, Pakistan**, with a **B.S. in Compute
 
 - 📖 Advanced C++ (templates, move semantics, concurrency)
 - 🧠 Complex data structures & algorithms
-- 🏗️ Design patterns beyond Singleton — Factory, Observer, Strategy
+- 🏗️ Design patterns beyond Singleton Factory, Observer, Strategy
 - 🌐 Backend frameworks for web development
 
 <br/>
